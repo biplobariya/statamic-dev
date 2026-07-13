@@ -1,0 +1,32 @@
+<header class="bg-white dark:bg-zinc-950 shadow w-full">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="/" class="inline-flex items-center">
+            {{ if branding:logo }}
+                <img
+                    src="{{ branding:logo }}"
+                    alt="{{ branding:site_name ?? site:name }}"
+                    class="h-8 w-auto"
+                >
+            {{ else }}
+                <span class="font-semibold text-zinc-900 dark:text-white">
+                    {{ branding:site_name ?? site:name }}
+                </span>
+            {{ /if }}
+        </a>
+        <ul class="flex gap-6 items-center">
+            {{ nav:header_menu }}
+                <li class="relative group">
+                    <a href="{{ url }}" class="hover:text-primary {{ if is_current || is_parent }}text-primary font-medium{{ /if }}">
+                        {{ title }}
+                    </a>
+
+                    {{ if children }}
+                        <ul class="absolute left-0 top-full mt-2 hidden group-hover:block bg-white dark:bg-zinc-950 shadow rounded-lg min-w-[180px] py-2 z-50">
+                            {{ *recursive children* }}
+                        </ul>
+                    {{ /if }}
+                </li>
+            {{ /nav:header_menu }}
+        </ul>
+    </nav>
+</header>

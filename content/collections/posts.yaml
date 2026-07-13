@@ -1,0 +1,14 @@
+title: Articles
+icon: hero-image-above-text
+template: default
+layout: layout
+revisions: false
+date: true
+sort_dir: asc
+preview_targets:
+  - label: Entry
+    url: '{permalink}'
+    refresh: true
+structure:
+  root: false
+  slugs: true

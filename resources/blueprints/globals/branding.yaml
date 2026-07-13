@@ -1,0 +1,20 @@
+title: Branding
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: site_name
+            field:
+              type: text
+              display: 'Site Name'
+              instructions: 'Shown when no logo is uploaded.'
+          -
+            handle: logo
+            field:
+              type: assets
+              display: Logo
+              container: assets
+              max_files: 1

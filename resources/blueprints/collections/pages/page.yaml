@@ -1,0 +1,174 @@
+title: Page
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          -
+            handle: content
+            field:
+              type: markdown
+              display: Content
+              localizable: true
+              escape_markup: true
+          -
+            handle: author
+            field:
+              type: users
+              display: Author
+              default: current
+              localizable: true
+              max_items: 1
+          -
+            handle: template
+            field:
+              type: template
+              display: Template
+              localizable: true
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'
+  hero_section:
+    display: 'Hero Section'
+    sections:
+      -
+        display: 'New Section'
+        fields:
+          -
+            handle: hero_title
+            field:
+              type: text
+              display: 'Hero Title'
+          -
+            handle: hero_description
+            field:
+              type: textarea
+              display: 'Hero Description'
+          -
+            handle: hero_image
+            field:
+              container: assets
+              type: assets
+              display: 'Hero Image'
+              restrict: true
+          -
+            handle: start_a_project_btn_text
+            field:
+              type: text
+              display: 'Start a project Btn text'
+          -
+            handle: start_a_project_btn_url
+            field:
+              type: link
+              display: 'Start a project btn url'
+          -
+            handle: view_our_work_btn_text
+            field:
+              type: text
+              display: 'View our work btn text'
+          -
+            handle: view_our_work_btn_url
+            field:
+              type: link
+              display: 'View our work btn url'
+  service_section:
+    display: 'Service Section'
+    sections:
+      -
+        display: 'New Section'
+        fields:
+          -
+            handle: service_sub_title
+            field:
+              type: text
+              display: 'Service Sub title'
+          -
+            handle: service_title
+            field:
+              type: text
+              display: 'Service title'
+          -
+            handle: service_short_desc
+            field:
+              type: textarea
+              display: 'Service Short Desc'
+          -
+            handle: services_list
+            field:
+              type: grid
+              display: 'Services List'
+              fields:
+                -
+                  handle: service_card_icon
+                  field:
+                    type: icon
+                    display: 'service card icon'
+                -
+                  handle: service_card_title
+                  field:
+                    type: text
+                    display: 'service card title'
+                -
+                  handle: service_card_desc
+                  field:
+                    type: textarea
+                    display: 'service card desc'
+  why_choose_us:
+    display: 'Why Choose Us'
+    sections:
+      -
+        display: 'New Section'
+        fields:
+          -
+            handle: why_choose_us_sub_title
+            field:
+              type: text
+              display: 'Why Choose us sub title'
+          -
+            handle: why_choose_us_title
+            field:
+              type: text
+              display: 'Why Choose us title'
+          -
+            handle: why_choose_us_card_list
+            field:
+              type: replicator
+              display: 'Why choose us card list'
+              sets:
+                new_set_group:
+                  display: 'New Set Group'
+                  sets:
+                    new_set:
+                      display: 'New Set'
+                      fields:
+                        -
+                          handle: choose_us_card_icon
+                          field:
+                            type: icon
+                            display: 'choose us card icon'
+                        -
+                          handle: choose_us_card_title
+                          field:
+                            type: text
+                            display: 'Choose us card title'
+                        -
+                          handle: choose_us_card_short_desc
+                          field:
+                            type: textarea
+                            display: 'Choose us card short desc'

@@ -1,0 +1,13 @@
+<div class="max-w-2xl mx-auto px-4 py-16">
+    <h1 class="text-4xl font-bold mb-4">{{ title }}</h1>
+    <div class="prose mb-8">{{ content }}</div>
+
+    {{ form:contact }}
+        <div class="space-y-4">
+            <input type="text" name="name" placeholder="Name" class="w-full border p-3 rounded">
+            <input type="email" name="email" placeholder="Email" class="w-full border p-3 rounded">
+            <textarea name="message" rows="5" class="w-full border p-3 rounded"></textarea>
+            <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded">Send</button>
+        </div>
+    {{ /form:contact }}
+</div>

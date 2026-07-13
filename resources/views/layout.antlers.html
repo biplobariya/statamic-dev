@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ site:short_locale }}">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ (title ?? site:name) | sanitize }}</title>
+        {{ vite src="resources/js/site.js|resources/css/site.css" }}
+    </head>
+    <body class="bg-cream font-sans leading-normal text-zinc-800 min-h-screen flex flex-col">
+        {{ partial:header }}
+        <main class="flex-1 w-full">
+            {{ template_content }}
+        </main>
+        {{ partial:footer }}
+    </body>
+</html>

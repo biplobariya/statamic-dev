@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@source "../views";
+@source "../../content";
+
+@theme {
+    --color-primary: #5500D9;
+    --color-primary-dark: #4400b0;
+    --color-cream: #FAF8F5;
+    --color-accent: #F97316;
+    --color-accent-soft: #FFF1E6;
+}

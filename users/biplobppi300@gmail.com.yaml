@@ -1,0 +1,13 @@
+name: Biplob
+super: true
+id: e30b838b-d8f6-4168-a7c7-e6ff61c93bac
+password_hash: $2y$12$6vbUj5JYsUdmcIWBgrfDse8wustdP2Finb2EkIczg8kcKOb52HjLK
+preferences:
+  locale: en
+  formatting_locale: en
+  theme: null
+  collections:
+    pages:
+      view: tree
+    posts:
+      view: list

@@ -1,0 +1,18 @@
+<section class="bg-cream w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div class="text-center max-w-3xl mx-auto">
+            <p class="text-sm font-semibold tracking-widest uppercase text-primary">
+                {{ eyebrow ?? "Who We Are" }}
+            </p>
+            <h1 class="mt-3 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold text-zinc-900 tracking-tight leading-[1.15]">
+                {{ title ?? "A small studio with" }}
+                <span class="bg-gradient-to-r from-primary to-orange-400 bg-clip-text text-transparent">
+                    {{ title_highlight ?? "big ambitions" }}
+                </span>
+            </h1>
+            <p class="mt-6 text-lg text-zinc-500 leading-relaxed max-w-2xl mx-auto">
+                {{ description ?? "We are designers, developers, and strategists united by one goal: helping founders turn bold ideas into polished digital products." }}
+            </p>
+        </div>
+    </div>
+</section>

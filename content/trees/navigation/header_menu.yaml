@@ -1,0 +1,21 @@
+tree:
+  - id: 6c796a24-1fa0-4ac0-a635-067a8c58610f
+    title: Home
+    url: /
+  - id: 9145ce96-1cfa-4189-a27d-4a45662d7e54
+    title: About
+    url: /about
+  - id: 9e52669e-2648-4679-b290-cf877f16f931
+    title: Contact
+    url: /contact
+  -
+    id: 8a1b976a-2e62-4c5d-8381-864a876c8587
+    title: Services
+    url: /services
+    children:
+      - id: abbefa54-d911-47ea-84b5-b422ea9a1788
+        title: 'service details'
+        url: /service-details
+      - id: 37ec547b-1229-4269-b95a-baccfb9984a2
+        title: 'service details 2'
+        url: /service-details-2
